@@ -1,0 +1,30 @@
+# Web Scraping
+scrapy==2.11.0
+scrapy-playwright==0.0.41
+beautifulsoup4==4.12.3
+requests==2.31.0
+fake-useragent==1.4.0
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.3
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# API
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Dashboard
+streamlit==1.30.0
+plotly==5.18.0
+
+# Utilities
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+schedule==1.2.1
